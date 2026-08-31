@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة عفيف الرقمية</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+    <!-- الشريط العلوي -->
+    <nav class="navbar">
+        <div class="logo">منصة<span>عفيف</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">الرئيسية</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#announcements">الإعلانات</a></li>
+            <li><a href="#stats">إحصائيات</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+        <a href="https://discord.com/users/861178361463832588" target="_blank" class="discord-btn">
+            حسابي في Discord
+        </a>
+    </nav>
+
+    <!-- الهيدر الرئيسي -->
+    <header id="home" class="hero">
+        <span class="badge">🚀 الجيل الجديد من الحلول الرقمية</span>
+        <h1>مرحباً بك مع <span>منصة عفيف</span></h1>
+        <p>نقدم أفضل الحلول والخدمات البرمجية المتكاملة لتطوير أعمالك ونقلها إلى المستوى التالي.</p>
+        <div class="hero-btns">
+            <button id="mainBtn" class="btn btn-primary">استكشف خدماتنا</button>
+            <a href="https://discord.com/users/861178361463832588" target="_blank" class="btn btn-secondary">تواصل معي ديسكورد</a>
+        </div>
+    </header>
+
+    <!-- قسم الإعلانات والمنشورات -->
+    <section id="announcements" class="announcements-section">
+        <div class="section-title">
+            <h2>📢 أحدث الإعلانات والمنشورات</h2>
+            <p>تابع آخر مستجداتنا والأعمال التي نقوم بنشرها أولاً بأول</p>
+        </div>
+
+        <!-- زر فتح لوحة التحكم السريعة -->
+        <div style="text-align: center; margin-bottom: 25px;">
+            <button id="toggleAdminBtn" class="btn btn-secondary" style="font-size: 0.85rem; padding: 6px 15px;">⚙️ لوحة إضافة الإعلانات</button>
+        </div>
+
+        <!-- لوحة إضافة منشور جديد (مخفية وتظهر عند الضغط) -->
+        <div id="adminPanel" class="admin-panel" style="display: none;">
+            <h3>إضافة منشور / إعلان جديد</h3>
+            <form id="addPostForm">
+                <input type="text" id="postTitle" placeholder="عنوان الإعلان" required>
+                <input type="text" id="postImgUrl" placeholder="رابط الصورة (أو اترك فارغاً للصورة الافتراضية)">
+                <textarea id="postDesc" placeholder="تفاصيل الإعلان..." rows="3" required></textarea>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">نشر الآن 🚀</button>
+            </form>
+        </div>
+
+        <div class="posts-grid" id="postsGrid">
+            <!-- سيتم عرض الإعلانات هنا تلقائياً -->
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section id="services" class="cards-section">
+        <div class="section-title">
+            <h2>ماذا نقدم في عفيف؟</h2>
+            <p>حلول برمجية ومصممة خصيصاً للتفوق في سوق العمل</p>
+        </div>
+        
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="تطوير المواقع">
+                </div>
+                <h3>تطوير المواقع</h3>
+                <p>واجهات مستجيبة وسريعة للغاية باستخدام أحدث التقنيات لضمان أفضل تجربة مستخدم.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80" alt="أنظمة متكاملة">
+                </div>
+                <h3>أنظمة متكاملة</h3>
+                <p>بناء قواعد بيانات وحلول سحابية آمنة عالية الكفاءة لتنظيم وتسهيل عملياتك.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80" alt="تصميم واجهات UI/UX">
+                </div>
+                <h3>تصميم واجهات UI/UX</h3>
+                <p>تصاميم عصرية وجذابة تجعل تفاعل العميل مع منتجك سهلاً وسلساً.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات -->
+    <section id="stats" class="stats-section">
+        <div class="stat-box">
+            <h3 class="counter" data-target="150">0</h3>
+            <p>مشروع منجز</p>
+        </div>
+        <div class="stat-box">
+            <h3 class="counter" data-target="99">0</h3>
+            <p>% نسبة الرضا</p>
+        </div>
+        <div class="stat-box">
+            <h3 class="counter" data-target="24">0</h3>
+            <p>ساعة دعم مستمر</p>
+        </div>
+    </section>
+
+    <!-- قسم التواصل عبر الديسكورد -->
+    <section id="contact" class="discord-section">
+        <div class="discord-box">
+            <h2>تواصل معي مباشرة على الديسكورد 💬</h2>
+            <p>يمكنك إرسال رسالة مباشرة للحصول على الاستشارات والدعم الفني.</p>
+            <a href="https://discord.com/users/861178361463832588" target="_blank" class="discord-main-btn">
+                افتح حسابي في Discord
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 | تطوير وإنشاء منصة **عفيف**</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
